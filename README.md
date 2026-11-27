@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 📸 Student Photo Finder
 
 ### Rediscover your school and college memories.
@@ -134,6 +134,5 @@ others to reuse, modify, or distribute this project.
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+
 **Made with ❤️ for bringing back school and college memories.**
-:::
